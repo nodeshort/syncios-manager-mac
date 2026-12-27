@@ -62,3 +62,4 @@ Set your default export folder on day one instead of letting imports pile into t
 Syncios Manager Mac is a product of its respective developer and is referenced here for identification only. Features and behavior can change between releases, so check the vendor's documentation for your version.
 
 <!-- m:a6b1608ffc -->
+
